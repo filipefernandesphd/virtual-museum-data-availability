@@ -1,34 +1,16 @@
 # Educational Metaverse Ecosystem evaluation data
 
-This repository documents two evaluations of the Educational Metaverse Ecosystem (EME) and the accompanying research ethics materials. One evaluation examined students’ experience with a virtual museum of local history in Manhuaçu, Minas Gerais, Brazil. The other assessed the perceived usability of the web platform used to access virtual worlds. The source files listed below are held in the research archive.
+This repository documents two evaluations of the Educational Metaverse Ecosystem (EME) and the accompanying research ethics materials. One evaluation examined students’ experience with a virtual museum of local history in Manhuaçu, Minas Gerais, Brazil. The other assessed the perceived usability of the web platform used to access virtual worlds.
 
-## Museum Evaluation
+## Repository folders
 
-The final museum evaluation used an adapted **MEEGA+** questionnaire. Forty-six students responded to 27 items on a five-point scale covering experience, usability, engagement, emotions, and perceived learning.
-
-| File | Contents |
+| Folder | Contents |
 | --- | --- |
-| `Museum Responses.csv` | Portuguese-language questionnaire export with responses from the final museum evaluation. |
-| `Screen Recording.zip` | Archive containing nine MP4 screen recordings associated with the museum evaluation. |
+| [Museum Evaluation](Museum%20Evaluation/) | Adapted MEEGA+ evaluation and inventory of the survey responses and recordings. |
+| [Platform Evaluation](Platform%20Evaluation/) | System Usability Scale (SUS) evaluation and inventory of the pilot and final survey workbooks. |
+| [Ethics Approval](Ethics%20Approval/) | Overview of Plataforma Brasil and inventory of the ethics documents. |
 
-## Platform Evaluation
-
-The web platform evaluation used the **System Usability Scale (SUS)**, a ten-item questionnaire on perceived usability. The final evaluation included 45 students and 10 teachers. SUS scores range from 0 to 100.
-
-| File | Contents |
-| --- | --- |
-| `Pilot Evaluation 1.xlsx` | Survey responses from the first platform pilot. |
-| `Pilot Evaluation 2.xlsx` | Survey responses from the second platform pilot. |
-| `Final Evaluation.xlsx` | Survey responses from the final platform evaluation. |
-
-## Research ethics
-
-The `Ethics Approval` folder in the research archive contains the project’s ethics submission cover sheet and informed consent form. Plataforma Brasil is Brazil’s national online system for registering and submitting research involving human participants for review by a Research Ethics Committee (*Comitê de Ética em Pesquisa*, CEP). [Brazilian Ministry of Health guidance](https://www.gov.br/pt-br/servicos/submeter-protocolo-de-pesquisa-na-plataforma-brasil-para-avaliacao-etica-de-pesquisa-com-seres-humanos).
-
-| File | Contents |
-| --- | --- |
-| `BrasilPlatform.pdf` | Project cover sheet (*Folha de Rosto*) generated for the ethics submission through Plataforma Brasil. |
-| `TCLE.pdf` | Portuguese-language informed consent form (*Termo de Consentimento Livre e Esclarecido*, TCLE). |
+Each folder documents the source files held in the research archive.
 
 ## Interpreting and sharing the data
 
